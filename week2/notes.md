@@ -62,3 +62,15 @@ To solve this, we can:
 3. If a match is found, return the current index.
 4. If no match is found after the iteration, return -1.
 
+## Day 7 - Minimum Size Subarray Sum
+In this problem, we are asked to find the minimal length of a contiguous subarray of which the sum is greater than or equal to a given target. If there is no such subarray, we return 0.
+
+To solve this, we can:
+1. Initialize two pointers, `left` and `right`, and a variable `current_sum` to keep track of the sum of the current window.
+2. Initialize `min_length` to infinity.
+3. Iterate through the array with the `right` pointer.
+4. Add `nums[right]` to `current_sum`.
+5. While `current_sum` is greater than or equal to the target, update `min_length` with the current window size and move the `left` pointer to the right, subtracting `nums[left]` from `current_sum`.
+6. Continue until the `right` pointer reaches the end of the array.
+7. Return `min_length` if it is not infinity, otherwise return 0.
+
