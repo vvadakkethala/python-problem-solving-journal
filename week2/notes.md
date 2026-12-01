@@ -74,3 +74,31 @@ To solve this, we can:
 6. Continue until the `right` pointer reaches the end of the array.
 7. Return `min_length` if it is not infinity, otherwise return 0.
 
+## Day 8 - Longest Substring Without Repeating Characters
+In this problem, we are asked to find the length of the longest substring without repeating characters in a given string.
+
+To solve this, we can:
+1. Initialize a set `seen` to keep track of characters in the current window.
+2. Initialize two pointers, `left` and `right`, to represent the window boundaries.
+3. Initialize `max_length` to 0.
+4. Iterate through the string with the `right` pointer.
+5. While the character at `right` is in `seen`, remove the character at `left` from `seen` and move `left` pointer to the right.
+6. Add the character at `right` to `seen`.
+7. Update `max_length` with the size of the current window.
+8. Continue until the `right` pointer reaches the end of the string.
+9. Return `max_length`.
+
+
+## Day 9 - Longest Repeating Character Replacement
+In this problem, we are asked to find the length of the longest substring containing the same letter after performing at most `k` character replacements.
+
+To solve this, we can:
+1. Initialize two pointers, `left` and `right`, and a dictionary `count` to keep track of character frequencies in the current window.
+2. Initialize `max_freq` to 0 and `max_length` to 0.
+3. Iterate through the string with the `right` pointer.
+4. Update the count of the character at `right` and update `max_freq` with the maximum frequency in the current window.
+5. While the window size minus `max_freq` is greater than `k`, decrement the count of the character at `left` and move `left` to the right.
+6. Update `max_length` with the size of the current window.
+7. Continue until the `right` pointer reaches the end of the string.
+8. Return `max_length`.
+

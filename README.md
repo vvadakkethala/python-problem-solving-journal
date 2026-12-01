@@ -33,8 +33,8 @@ This is my 4-week journey to level up from Level 3 to Level 6–7 in Python prob
 5.  [x] Container With Most Water
 6.  [x] Find the Index of the First Occurrence in a String
 7.  [x] Minimum Size Subarray Sum
-8.  [ ] Longest Substring Without Repeating Characters
-9.  [ ] Longest Repeating Character Replacement
+8.  [x] Longest Substring Without Repeating Characters
+9.  [x] Longest Repeating Character Replacement
 10. [ ] Permutation in String
 11. [ ] Find All Anagrams in a String
 12. [ ] Sliding Window Maximum
