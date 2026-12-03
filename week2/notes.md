@@ -102,3 +102,17 @@ To solve this, we can:
 7. Continue until the `right` pointer reaches the end of the string.
 8. Return `max_length`.
 
+
+## Day 10 - Permutation in String
+In this problem, we are asked to determine if one string is a permutation of another string and is a substring of the second string.
+
+To solve this, we can:
+1. Use a sliding window approach with two pointers, `left` and `right`.
+2. Maintain a counter for the characters in the first string.
+3. Expand the window by moving the `right` pointer and updating the window counter.
+4. If the window size exceeds the length of the first string, shrink the window by moving the `left` pointer and updating the window counter.
+5. At each step, compare the window counter with the first string counter.
+6. If they match, return `True`.
+7. Continue until the `right` pointer reaches the end of the string.
+8. If no match is found, return `False`.
+
