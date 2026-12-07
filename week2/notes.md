@@ -116,3 +116,17 @@ To solve this, we can:
 7. Continue until the `right` pointer reaches the end of the string.
 8. If no match is found, return `False`.
 
+
+## Day 11 - Find All Anagrams in a String
+In this problem, we are asked to find all start indices of anagrams of a string `p` in another string `s`.
+
+To solve this, we can:
+1. Use a sliding window approach with two pointers, `left` and `right`.
+2. Maintain a counter for the characters in `p` and a counter for the current window in `s`.
+3. Expand the window by moving the `right` pointer and updating the window counter.
+4. If the window size exceeds the length of `p`, shrink the window by moving the `left` pointer and updating the window counter.
+5. At each step, compare the window counter with the `p` counter.
+6. If they match, record the `left` pointer as a start index of an anagram.
+7. Continue until the `right` pointer reaches the end of the string.
+8. Return the list of start indices.
+
