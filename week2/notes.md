@@ -130,3 +130,17 @@ To solve this, we can:
 7. Continue until the `right` pointer reaches the end of the string.
 8. Return the list of start indices.
 
+
+## Day 12 - Sliding Window Maximum
+In this problem, we are asked to find the maximum value in each sliding window of size `k` in an array of integers.
+
+To solve this, we can:
+1. Use a deque to store indices of elements in the current window, maintaining a decreasing order of values.
+2. Iterate through the array with a `right` pointer.
+3. Remove indices from the front of the deque if they are out of the current window.
+4. Remove indices from the back of the deque if the corresponding value is less than the current element.
+5. Append the current index to the deque.
+6. If the window has reached size `k`, record the value at the front of the deque as the maximum for the current window.
+7. Continue until the `right` pointer reaches the end of the array.
+8. Return the list of maximum values for each window.
+

@@ -46,7 +46,7 @@ A self-paced journey through Python, data structures, algorithms, and LeetCode p
 - [x] Longest Repeating Character Replacement
 - [x] Permutation in String
 - [x] Find All Anagrams in a String
-- [ ] Sliding Window Maximum (Monotonic Deque)
+- [x] Sliding Window Maximum (Monotonic Deque)
 - [ ] Subarrays with K Different Integers (Exactly K = At Most K - At Most K-1)
 - [ ] Longest Subarray of 1's After Deleting One Element
 - [ ] Max Consecutive Ones III
