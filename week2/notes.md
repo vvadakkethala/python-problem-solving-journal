@@ -144,3 +144,16 @@ To solve this, we can:
 7. Continue until the `right` pointer reaches the end of the array.
 8. Return the list of maximum values for each window.
 
+## Day 13 - Subarrays with K Different Integers
+In this problem, we are asked to find the number of subarrays with exactly `k` different integers.
+
+To solve this, we can:
+1. Define a helper function `atMostK` that returns the number of subarrays with at most `k` different integers.
+2. Use a sliding window approach with two pointers, `left` and `right`.
+3. Maintain a counter for the elements in the current window.
+4. Expand the window by moving the `right` pointer and updating the counter.
+5. If the number of distinct elements exceeds `k`, shrink the window by moving the `left` pointer and updating the counter.
+6. Count the number of subarrays ending at `right` with at most `k` distinct elements.
+7. Continue until the `right` pointer reaches the end of the array.
+8. Return `atMostK(nums, k) - atMostK(nums, k - 1)` to get the number of subarrays with exactly `k` different integers.
+
